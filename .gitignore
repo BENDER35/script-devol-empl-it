@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Result files (will be managed separately)
+empleos_madrid*.txt
+empleos_madrid_pro.*
+empresas_hardware_pro.*
+empresas_linux_madrid*
