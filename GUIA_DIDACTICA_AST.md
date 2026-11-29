@@ -1,0 +1,65 @@
+# Guía didáctica: 🤖 Scripts de Búsqueda de Empleos y Empresas IT - Madrid
+
+[Español](README.md) · [English](README_EN.md) · [Bable/Asturianu](README_AST.md) · [Guía ES](GUIA_DIDACTICA.md) · [Guía EN](GUIA_DIDACTICA_EN.md) · [Guía AST](GUIA_DIDACTICA_AST.md)
+
+## Oxetivu
+
+Aprender a usar `buscar_empleos.py` pasu a pasu, entender cada opción y comprobar el resultáu.
+
+## Antes d’empezar
+
+esta colección de scripts automatiza la búsqueda y extracción ofertas de empleo y empresas del sector tecnológico en Madrid, utilizando DuckDuckGo Search y con versiones avanzadas que integran la API de Gemini AI pa extracción estructurada de datos.
+
+## Pasu 1. Preparar l’entornu
+
+```bash
+git clone https://github.com/BENDER35/script-devol-empl-.git
+cd script-devol-empl-
+chmod +x buscar_empleos.py
+```
+
+## Pasu 2. Probar de forma segura
+
+Executa primero l’ayuda o’l modo simulación (si esiste) y llee la salida:
+
+```bash
+./buscar_empleos.py --help
+```
+
+## Pasu 3. Executar un casu real
+
+```bash
+python3 -m venv venv
+source venv/bin/activate
+pip install requests beautifulsoup4 duckduckgo-search
+pip install google-genai pydantic rich curl_cffi
+pip install tenacity
+```
+
+## Pasu 4. Comprobar
+
+- Mira los ficheros xeneraos y la salida de terminal.
+- Usa `git status` pa confirmar que nun hai cambeos inesperaos.
+- Si da fallu, vuelve executar con `--help` y revisa los requisitos.
+
+## Exercicios
+
+1. Executa el script con cada opción principal y anota les diferencies.
+2. Cambia un parámetru y esplica cómo cambia’l resultáu.
+3. Restaura l’estáu inicial con `git checkout -- .`.
+
+## Problemes habituales
+
+| Síntoma | Aición |
+|---|---|
+| `Permission denied` | `chmod +x buscar_empleos.py` |
+| Falta un módulu de Python | `python3 -m pip install <módulu>` |
+| L’espeyu nun sincroniza | Comprueba los secretos `GITLAB_TOKEN` / `GH_TOKEN` |
+
+## Glosariu
+
+- **script**: ficheru con instrucciones pa automatizar una xera.
+- **espeyu**: copia idéntica del repositoriu n’otra plataforma.
+- **dry-run**: simulación que nun cambia nada.
+
+Pa más contestu: Esta colección de scripts automatiza la búsqueda y extracción ofertas de empleo y empresas del sector tecnológico en Madrid, utilizando DuckDuckGo Search y con versiones avanzadas que integran la API de Gemini AI para extracción estructurada de datos..
