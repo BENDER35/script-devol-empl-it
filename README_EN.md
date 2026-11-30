@@ -108,3 +108,17 @@ This makes scripts compatible with the free Gemini account, which has stricter r
 
 ## 📜 License
 These scripts are for educational and personal use. Respect website terms of service.
+
+## Windows usage
+
+- **WSL2 (recommended):** run `wsl --install`, open Ubuntu and use the `.sh` scripts as on Linux.
+- **Native PowerShell:** the mirror scripts have `.ps1` versions in `scripts/`:
+
+```powershell
+$env:GITLAB_TOKEN = "your-gitlab-token"
+.\scripts\mirror-to-gitlab.ps1
+$env:GH_TOKEN = "your-github-token"
+.\scripts\mirror-to-github.ps1
+```
+
+- If the main script is Bash-only, run it from WSL or Git Bash.

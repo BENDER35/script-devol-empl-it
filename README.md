@@ -108,3 +108,17 @@ Esto hace que los scripts sean compatibles con la cuenta gratuita, que tiene lí
 
 ## 📜 Licencia
 Estos scripts son para uso educativo y personal. Respeta los términos de servicio de los sitios web consultados.
+
+## Uso en Windows
+
+- **WSL2 (recomendado):** `wsl --install`, después abre Ubuntu y ejecuta los scripts `.sh` como en Linux.
+- **PowerShell nativo:** los scripts de espejo tienen versión `.ps1` en `scripts/`:
+
+```powershell
+$env:GITLAB_TOKEN = "tu-token-de-gitlab"
+.\scripts\mirror-to-gitlab.ps1
+$env:GH_TOKEN = "tu-token-de-github"
+.\scripts\mirror-to-github.ps1
+```
+
+- Si el script principal solo existe en Bash, ejecútalo desde WSL o Git Bash.
