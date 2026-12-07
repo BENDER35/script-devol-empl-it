@@ -14,7 +14,7 @@ function Assert-LastExit {
 }
 
 if (-not $env:GH_TOKEN) { throw "Define GH_TOKEN (secreto/variable local)" }
-if (-not $GithubRepo) { $GithubRepo = "BENDER35/script-devol-empl-it.git" }
+if (-not $GithubRepo) { $GithubRepo = "BENDER35/script_devol_empl_IT.git" }
 
 $url = "https://x-access-token:$($env:GH_TOKEN)@github.com/$GithubRepo"
 $remote = "github-mirror"
