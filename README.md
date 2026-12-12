@@ -1,4 +1,9 @@
-# 🤖 Scripts de Búsqueda de Empleos y Empresas IT - Madrid
+# Mirror Status
+- GitHub: https://github.com/BENDER35/script_devol_empl_IT
+- GitLab: https://gitlab.com/BENDER_5000/script_devol_empl_IT
+
+This project is mirrored between GitHub and GitLab for backup and accessibility.
+
 
 ## Overview
 Esta colección de scripts automatiza la búsqueda y extracción ofertas de empleo y empresas del sector tecnológico en Madrid, utilizando **DuckDuckGo Search** y con versiones avanzadas que integran la **API de Gemini AI** para extracción estructurada de datos.
